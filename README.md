@@ -1,10 +1,11 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8A5CF6&height=180&section=header&text=Saba%20Naz&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=57001F&height=180&section=header&text=Saba%20Naz&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=8A5CF6&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Saba+Naz+%F0%9F%91%8B;Frontend+Developer+%F0%9F%92%BB;AI+Engineering+%F0%9F%A4%96;JavaScript+%E2%9C%85+%7C+React.js+%F0%9F%8C%B1+%7C+Next.js+%7C+Python;Building+modern+web+experiences+with+AI+%F0%9F%9A%80" />
-</p>  
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=F2A0BE&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Saba+Naz+%F0%9F%91%8B;Frontend+Developer+%F0%9F%92%BB;AI+Engineering+%F0%9F%A4%96;JavaScript+%E2%9C%85+%7C+React.js+%F0%9F%8C%B1+%7C+Next.js+%7C+Python;Building+modern+web+experiences+with+AI+%F0%9F%9A%80" />
+</p>
 
 <p>
 💻 <b>Frontend Developer</b> • 🤖 <b>AI Engineering</b> • 🎓 <b>BS Data Science — 3rd Semester</b>
@@ -14,7 +15,7 @@
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=devv-SabaNaz&label=Profile%20Views&color=8A5CF6&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=devv-SabaNaz&label=Profile%20Views&color=850F3D&style=for-the-badge" />
 
 </div>
 
@@ -75,7 +76,7 @@ An AI-powered career companion and portfolio assistant built to showcase skills,
 <div align="center">
 
 <a href="https://fe-06-streaming-chat-zeta.vercel.app/">
-<img src="https://img.shields.io/badge/🚀%20LIVE%20DEMO-8A5CF6?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/🚀%20LIVE%20DEMO-850F3D?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
 </div>
@@ -90,11 +91,14 @@ A responsive café website focused on clean layouts, modern frontend design, and
 
 <div align="center">
 
-
 <a href="https://brew-bloom-cafe-orcin.vercel.app/">
-<img src="https://img.shields.io/badge/🚀%20LIVE%20DEMO-8A5CF6?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/🚀%20LIVE%20DEMO-850F3D?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
- 
+
+</div>
+
+---
+
 ## 💜 My GitRoll Profile
 
 <p align="center">
@@ -111,9 +115,9 @@ A responsive café website focused on clean layouts, modern frontend design, and
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=devv-SabaNaz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=devv-SabaNaz&show_icons=true&bg_color=57001F&title_color=F2A0BE&text_color=FFFFFF&icon_color=B52B62&hide_border=true&rank_icon=github" height="165"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=devv-SabaNaz&theme=tokyonight&hide_border=true" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=devv-SabaNaz&background=57001F&ring=F2A0BE&fire=B52B62&currStreakLabel=F2A0BE&sideNums=FFFFFF&sideLabels=F2A0BE&dates=E8C5D3&hide_border=true" height="165"/>
 
 </div>
 
@@ -138,7 +142,7 @@ A responsive café website focused on clean layouts, modern frontend design, and
 <div align="center">
 
 <a href="https://www.linkedin.com/in/saba-naz-datascientist/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-8A5CF6?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-850F3D?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <br><br>
@@ -161,10 +165,10 @@ A responsive café website focused on clean layouts, modern frontend design, and
 
 <br><br>
 
-### 💜 Consistency • Growth • Progress
+### 💗 Consistency • Growth • Progress
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8A5CF6&height=160&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=57001F&height=160&section=footer"/>
 
 </div>
